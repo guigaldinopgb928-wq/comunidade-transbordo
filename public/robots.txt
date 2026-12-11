@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comunidade-transbordo.vercel.app/sitemap.xml
